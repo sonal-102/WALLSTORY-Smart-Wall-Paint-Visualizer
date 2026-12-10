@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+:root {
+  --ivory: #F5F0E8;
+  --beige: #E4DDD1;
+  --taupe: #C8BBAA;
+  --mocha: #795548;
+  --espresso: #3B2418;
+  --cocoa: #6B351C;
+
+  --terracotta: #B87961;
+  --dusty-rose: #C9A69A;
+  --sage: #9BA58B;
+  --gold: #B89A65;
+}
